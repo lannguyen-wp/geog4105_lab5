@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; }
+
+.app { display: flex; height: 100vh; }
+
+.panel {
+  width: 33%;
+  padding: 12px;
+  border-right: 1px solid #ddd;
+  background: #fafafa;
+  overflow: auto;
+}
+
+#map { flex: 1; }
+
+ul { margin: 0; padding-left: 18px; }
+
+/* census — thin blue outline, no fill */
+.lyr-census {
+  stroke: blue;
+  stroke-width: 1;
+  fill: blue;
+  fill-opacity: 0.05;
+}
+
+/* structures — orange border + fill */
+.lyr-structures {
+  stroke: orange;
+  stroke-width: 1;
+  fill: orange;
+  fill-opacity: 0.5;
+}
+
+/* traffic — dark grey medium lines */
+.lyr-traffic {
+  stroke: #444;
+  stroke-width: 3;
+  fill: none;
+}
+
+/* hydrants — red triangle */
+.hydrant-icon {
+  color: red;
+  font-size: 10px;
+  line-height: 10px;
+}
