@@ -200,11 +200,10 @@ async function loadLayer(layerName) {
     }
   }
 
-  // zoom to all layers
-  if (bounds.length) {
-    let all = bounds[0];
-    for (let i = 1; i < bounds.length; i++) all = all.extend(bounds[i]);
-    map.fitBounds(all.pad(0.1));
+  // Fit map to all layers if bounds exist
+  if (bounds.length > 0) {
+    const allBounds = L.latLngBounds(bounds);
+    map.fitBounds(allBounds);
   }
 })();
 
